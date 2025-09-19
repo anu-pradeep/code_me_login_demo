@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "523293412359",
+    "project_id": "codemedemo-5e9f6",
+    "storage_bucket": "codemedemo-5e9f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523293412359:android:701ed51f5be3009d226ea2",
+        "android_client_info": {
+          "package_name": "com.example.code_me_login_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBcRco8nKyKZYr1uhKiD2XmVik5tZuZY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523293412359:android:ec826ae1189116b4226ea2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_login_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBcRco8nKyKZYr1uhKiD2XmVik5tZuZY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
